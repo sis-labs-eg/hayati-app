@@ -2,7 +2,7 @@
 
 تطبيق شخصي لتنظيم يومك: الدين، الدنيا، والشغل في مكان واحد — مع مزامنة اختيارية على حساب جوجل.
 
-**الإصدار الحالي: 1.0**
+**الإصدار الحالي: 1.1**
 
 ## التحميل
 
@@ -15,7 +15,7 @@ https://github.com/sis-labs-eg/hayati-app/releases/latest/download/Hayati.apk
 1. افتح رابط التحميل من هاتف أندرويد.
 2. لو ظهر تنبيه "تثبيت من مصدر غير معروف"، اسمح للمتصفح بالتثبيت لمرة واحدة.
 3. لو ظهر تحذير Google Play Protect "تطبيق غير معروف"، فهذا لأن التطبيق غير منشور على Google Play حالياً. اختر "مزيد من التفاصيل" ثم "التثبيت على أي حال".
-4. **مهم:** نسخة 1.0 موقّعة بمفتاح جديد، فمش هتتثبت فوق نسخة أقدم. صدّر نسخة احتياطية من التطبيق القديم أولاً، ثم أزل القديم، ثم ثبّت هذه النسخة، ثم استورد النسخة الاحتياطية.
+4. التحديثات بتتثبّت فوق النسخة اللي عندك من غير ما تمسح التطبيق وبياناتك بتفضل زي ما هي. (لو جاي من نسخة أقدم من 1.0، صدّر نسخة احتياطية الأول.)
 
 ## ربط جوجل
 
@@ -35,9 +35,9 @@ sis.support.eg@gmail.com
 
 A personal life-management app: deen, dunya and work in one place, with optional Google account sync.
 
-**Current version: 1.0.** Download: https://github.com/sis-labs-eg/hayati-app/releases/latest/download/Hayati.apk
+**Current version: 1.1.** Download: https://github.com/sis-labs-eg/hayati-app/releases/latest/download/Hayati.apk
 
-Install notes: allow installs from your browser once. Google Play Protect may warn about an unknown app because Hayati is not on Google Play yet: tap "More details", then "Install anyway". Version 1.0 is signed with a new key, so it cannot install over an older build: export a backup first, uninstall the old app, install this one, then import.
+Install notes: allow installs from your browser once. Google Play Protect may warn about an unknown app because Hayati is not on Google Play yet: tap "More details", then "Install anyway". Updates install over your existing copy without uninstalling, and your data stays. (Coming from a build older than 1.0, export a backup first.)
 
 Data stays on your phone. The optional cloud backup is one file in the appDataFolder of your own Google Drive account, reachable only by you. No analytics, no tracking, nothing sent anywhere else.
 
