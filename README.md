@@ -2,7 +2,7 @@
 
 تطبيق شخصي لتنظيم يومك: الدين، الدنيا، والشغل في مكان واحد — مع مزامنة اختيارية على حساب جوجل.
 
-**الإصدار الحالي: 1.3**
+**الإصدار الحالي: 1.4**
 
 ## التحميل
 
@@ -35,7 +35,7 @@ sis.support.eg@gmail.com
 
 A personal life-management app: deen, dunya and work in one place, with optional Google account sync.
 
-**Current version: 1.3.** Download: https://github.com/sis-labs-eg/hayati-app/releases/latest/download/Hayati.apk
+**Current version: 1.4.** Download: https://github.com/sis-labs-eg/hayati-app/releases/latest/download/Hayati.apk
 
 Install notes: allow installs from your browser once. Google Play Protect may warn about an unknown app because Hayati is not on Google Play yet: tap "More details", then "Install anyway". Updates install over your existing copy without uninstalling, and your data stays. (Coming from a build older than 1.0, export a backup first.)
 
