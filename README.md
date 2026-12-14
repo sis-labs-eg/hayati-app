@@ -1,25 +1,16 @@
-# حياتي (Hayati) - تحميل تطبيق الأندرويد
+# حياتي (Hayati)
 
-تطبيق شخصي لتنظيم يومك: الدين، الدنيا، والشغل في مكان واحد — مع مزامنة اختيارية على حساب جوجل.
+تطبيق شخصي لتنظيم يومك: الدين، الدنيا، والشغل في مكان واحد — مع نسخة احتياطية اختيارية على حساب جوجل بتاعك.
 
-**الإصدار الحالي: 2.5**
+**مفيش نسخ عامة هنا.** كل النسخ القديمة اتشالت من صفحة الإصدارات، والتحميل بقى بلينك خاص بيتبعت للمستخدم مباشرة.
 
-## التحميل
+## التحديث
 
-https://github.com/sis-labs-eg/hayati-app/releases/latest/download/Hayati.apk
+النسخ الجديدة بتتثبّت فوق القديمة من غير ما تمسح التطبيق، والبيانات بتفضل زي ما هي.
 
-صفحة الإصدارات: https://github.com/sis-labs-eg/hayati-app/releases
+## النسخ الاحتياطي
 
-## التثبيت
-
-1. افتح رابط التحميل من هاتف أندرويد.
-2. لو ظهر تنبيه "تثبيت من مصدر غير معروف"، اسمح للمتصفح بالتثبيت لمرة واحدة.
-3. لو ظهر تحذير Google Play Protect "تطبيق غير معروف"، فهذا لأن التطبيق غير منشور على Google Play حالياً. اختر "مزيد من التفاصيل" ثم "التثبيت على أي حال".
-4. التحديثات بتتثبّت فوق النسخة اللي عندك من غير ما تمسح التطبيق وبياناتك بتفضل زي ما هي. (لو جاي من نسخة أقدم من 1.0، صدّر نسخة احتياطية الأول.)
-
-## ربط جوجل
-
-من الإعدادات ← ربط جوجل، اختار حساب جوجل بتاعك. التطبيق بيحفظ ملف نسخة واحد في مساحة التطبيق الخاصة (appDataFolder) جوه درايف الحساب اللي تختاره — يعني بياناتك بتتحفظ في حسابك انت، مش عندنا. على أي موبايل تدخل عليه بنفس الحساب هتلاقي بياناتك.
+من الإعدادات → «النسخة الاحتياطية»: تصدير ملف `hayati-backup-YYYY-MM-DD.json` واستيراده في أي وقت، وده شغال من غير أي حساب جوجل. ولو ربطت جوجل، التطبيق بيحفظ نسخة في مساحة التطبيق الخاصة (appDataFolder) جوه درايف حسابك انت.
 
 ## الخصوصية
 
@@ -28,17 +19,3 @@ https://github.com/sis-labs-eg/hayati-app/releases/latest/download/Hayati.apk
 ## الدعم
 
 sis.support.eg@gmail.com
-
----
-
-## Hayati - Android download
-
-A personal life-management app: deen, dunya and work in one place, with optional Google account sync.
-
-**Current version: 2.1.** Download: https://github.com/sis-labs-eg/hayati-app/releases/latest/download/Hayati.apk
-
-Install notes: allow installs from your browser once. Google Play Protect may warn about an unknown app because Hayati is not on Google Play yet: tap "More details", then "Install anyway". Updates install over your existing copy without uninstalling, and your data stays. (Coming from a build older than 1.0, export a backup first.)
-
-Data stays on your phone. The optional cloud backup is one file in the appDataFolder of your own Google Drive account, reachable only by you. No analytics, no tracking, nothing sent anywhere else.
-
-Published by SIS Labs. Support: sis.support.eg@gmail.com
